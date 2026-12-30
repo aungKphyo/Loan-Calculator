@@ -4,54 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Loan Calculator</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
-<style>
-    body{
-        background-color: #f2f2f2;
-        font-family: 'Times New Roman', Times, serif;
-    }
-    .main{
-        background-color: white;
-        max-width: 600px;
-        box-shadow: 0 0 10px gray;
-        margin: 100px auto;
-        padding: 20px;
-        border-radius: 12px;
-    }
-    h2{
-        margin-top: 0;
-        text-align: center;
-    }
-    input{
-        border: none;
-        outline: none;
-        padding: 10px 0;
-        border: 1px solid #ccc;
-        border-radius: 4px;
-        margin: 10px 0;
-        width: 100%;
-    }
-    button {
-        background-color: #4caf50;
-        color: white;
-        padding: 10px;
-        border: none;
-        cursor: pointer;
-        margin: 10px 0;
-        width: 100%;
-        font-size: 18px;
-        text-transform: uppercase;
-        transition: background-color 0.2s ease;
-    }
-    button:hover {
-        background-color: #45a049;
-    }
-    span {
-        font-size: 24px;
-        font-weight: bold;
-        margin-top: 10px;
-    }
-</style>
 <body>
     <div class="main">
         <h2>Loan Calculator</h2>
@@ -65,20 +19,6 @@
         <h4>Monthly Payment : <span id="total"></span></h4>
     </div>
 
-    <script>
-        let loan = document.getElementById("loan");
-        let ir = document.getElementById("ir");
-        let month = document.getElementById("month");
-        let total = document.getElementById("total");
-
-        function calculate(){
-            let lonevalue = Number(loan.value)
-            let irvalue = Number(ir.value);
-            let monthvale = Number(month.value);
-            let totalvalue = (lonevalue+(lonevalue*(irvalue/100)*(monthvale/12))).toFixed(2);
-            total.textContent = totalvalue;
-
-        }
-    </script>
+    <script src="./app.js"></script>
 </body>
 </html>
