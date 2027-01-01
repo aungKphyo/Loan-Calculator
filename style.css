@@ -4,7 +4,7 @@ body{
 }
 .main{
     background-color: white;
-    max-width: 600px;
+    max-width: 500px;
         box-shadow: 0 0 10px gray;
         margin: 100px auto;
         padding: 20px;
